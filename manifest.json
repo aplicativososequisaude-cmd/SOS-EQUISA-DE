@@ -1,0 +1,41 @@
+{
+  "background_color": "#ffffff",
+  "dir": "auto",
+  "display": "standalone",
+  "name": "SOS EQUISAÚDE",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "SOS EQUISAÚDE",
+  "start_url": "https://maxwellsabino19-alt.github.io/SOS-EQUISAUDE/",
+  "theme_color": "#171618",
+  "icons": [
+    {
+      "src": "./img/icon512_rounded.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "isSquare": true,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 512,
+      "is512x512": true,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "./img/icon512_maskable.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "isSquare": true,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 512,
+      "is512x512": true,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "id": "sos-equi-000001",
+  "lang": "pt-br"
+}
